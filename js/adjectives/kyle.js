@@ -1,5 +1,9 @@
 adjectives = adjectives.concat([
     'short',
     'crafty',
-    'wiley'
+    'wiley',
+    'steathy',
+    'loud',
+    'funny',
+    'boring',
 ]);

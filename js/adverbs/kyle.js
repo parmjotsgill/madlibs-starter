@@ -1,5 +1,9 @@
 adverbs = adverbs.concat([
     'quickly',
     'foolishly',
-    'coyly'
+    'coyly',
+    'slyly',
+    'lovingly',
+    'randomly',
+    'lavishly'
 ]);

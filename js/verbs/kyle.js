@@ -1,5 +1,9 @@
 verbs = verbs.concat([
     'run',
     'jump',
-    'code'
+    'code',
+    'hit',
+    'chew',
+    'fight',
+    'yells'
 ]);

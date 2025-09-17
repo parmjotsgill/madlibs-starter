@@ -1,9 +1,9 @@
 nouns = nouns.concat([
     'man',
     'bear',
-    'pig'
-    'prof'
-    'student'
-    'mug'
+    'pig',
+    'prof',
+    'student',
+    'mug',
     'monk'
 ]);
